@@ -1,0 +1,18 @@
+{
+  "Group": "HytaleThankmas",
+  "Name": "SilverBellsGadget",
+  "Description": "Silver Bells gadget, made for the Thankmas 2026 Mod Jam",
+  "Authors": [
+    {
+      "Name": "SAMPL3R"
+    },
+    {
+      "Name": "Nullicorn"
+    }
+  ],
+  "Version": "0.1.0-SNAPSHOT",
+  "ServerVersion": ">=0.7.7 <0.8.0",
+  "Main": "me.nullicorn.hytale.thxmas.silverbells.SilverBellsPlugin",
+  "IncludesAssetPack": true,
+  "Dependencies": {}
+}

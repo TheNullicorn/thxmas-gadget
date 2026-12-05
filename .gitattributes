@@ -1,0 +1,2 @@
+# Preserve CRLF for gradlew.bat, the gradle wrapper script for Windows.
+/gradlew.bat text eol=crlf

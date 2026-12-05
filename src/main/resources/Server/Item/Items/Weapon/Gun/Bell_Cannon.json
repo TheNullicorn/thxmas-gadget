@@ -1,0 +1,57 @@
+{
+  "Interactions": {
+    "Primary": {
+      "Interactions": [
+        {
+          "Type": "Simple",
+          "Next": {
+            "Type": "Projectile",
+            "Config": "Bell_Cannon_Bell",
+            "Lifetime": 10
+          },
+          "RunTime": 0.13,
+          "Effects": {
+            "ItemPlayerAnimationsId": "Bell_Cannon",
+            "ItemAnimationId": "Shoot",
+            "MovementEffects": {
+              "SpeedMultiplier": 10
+            }
+          }
+        }
+      ],
+      "RequireNewClick": true,
+      "Cooldown": {
+        "Id": "Bell_Cannon_Shoot",
+        "Cooldown": 0.13
+      }
+    },
+    "Secondary": {
+      "Interactions": [
+        {
+          "Type": "SilverBells.CycleSong"
+        }
+      ],
+      "RequireNewClick": true,
+      "Cooldown": {
+        "Id": "Bell_Cannon_Cycle_Song",
+        "Cooldown": 2.0
+      }
+    }
+  },
+  "Model": "Items/Weapons/Bell_Cannon_Arm/Bell_Cannon_Rifle.blockymodel",
+  "Texture": "Items/Weapons/Bell_Cannon_Arm/Bell_Cannon_Rifle.png",
+  "PlayerAnimationsId": "Bell_Cannon",
+  "Icon": "Icons/ItemsGenerated/Bell_Cannon.png",
+  "IconProperties": {
+    "Scale": 0.5,
+    "Rotation": [
+      333,
+      82,
+      0
+    ],
+    "Translation": [
+      -7,
+      -24
+    ]
+  }
+}

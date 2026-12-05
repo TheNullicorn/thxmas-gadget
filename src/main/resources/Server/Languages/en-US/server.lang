@@ -1,0 +1,10 @@
+silverBells.songs.jingleBells.title = Jingle Bells
+
+items.Bell_Cannon.name = Bell Cannon
+items.Song_Unlock.name = Unlock Song: {songTitle}
+
+interactions.silverBells.unlockSong.primary   = Song Get!
+interactions.silverBells.unlockSong.secondary = {songTitle}
+
+interactions.silverBells.selectSong.primary   = Song Select:
+interactions.silverBells.selectSong.secondary = {songTitle}

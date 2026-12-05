@@ -1,0 +1,30 @@
+{
+  "Model": "Mushee",
+  "Interactions": {
+    "ProjectileBounce": {
+      "Interactions": [
+        {
+          "Type": "Simple",
+          "Effects": {}
+        }
+      ]
+    }
+  },
+  "Physics": {
+    "Type": "Standard",
+    "Gravity": 25,
+    "TerminalVelocityAir": 100,
+    "Bounciness": 0.825,
+    "BounceCount": 1,
+    "RotationMode": "VelocityRoll",
+    "AllowRolling": true,
+    "RollingSpeed": 0.01,
+    "BounceLimit": 0
+  },
+  "LaunchForce": 30,
+  "SpawnOffset": {
+    "Y": -0.5,
+    "X": 0.25,
+    "Z": -1
+  }
+}
