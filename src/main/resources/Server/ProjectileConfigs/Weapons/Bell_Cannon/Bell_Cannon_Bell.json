@@ -1,5 +1,6 @@
 {
   "Model": "Bell_Projectile",
+  "UseModelScale": true,
   "Interactions": {
     "ProjectileHit": {
       "Interactions": [
