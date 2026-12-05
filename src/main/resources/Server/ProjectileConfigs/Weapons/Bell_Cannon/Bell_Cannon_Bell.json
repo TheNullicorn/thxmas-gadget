@@ -1,5 +1,5 @@
 {
-  "Model": "Mushee",
+  "Model": "Bell_Projectile",
   "Interactions": {
     "ProjectileBounce": {
       "Interactions": [
