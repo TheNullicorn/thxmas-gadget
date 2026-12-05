@@ -35,16 +35,24 @@
           }
         },
         {
-          "Type": "RemoveEntity",
-          "Entity": "User"
+          "Type": "Simple",
+          "RunTime": 0.5,
+          "Next": {
+            "Type": "RemoveEntity",
+            "Entity": "User"
+          }
         }
       ]
     },
     "ProjectileMiss": {
       "Interactions": [
         {
-          "Type": "RemoveEntity",
-          "Entity": "User"
+          "Type": "Simple",
+          "RunTime": 0.5,
+          "Next": {
+            "Type": "RemoveEntity",
+            "Entity": "User"
+          }
         }
       ]
     }
