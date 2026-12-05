@@ -117,7 +117,7 @@ public class SilverBellsPlugin extends JavaPlugin {
 
             final Sequence sequence;
             try {
-                sequence = MidiSystem.getSequence(midiFilePath.toFile());
+                sequence = MidiSystem.getSequence(Files.newInputStream(midiFilePath));
             } catch (final InvalidMidiDataException e) {
                 // TODO
                 throw new RuntimeException(e);
