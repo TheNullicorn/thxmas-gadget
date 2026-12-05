@@ -70,7 +70,7 @@ public class BellBounceSystem extends RefSystem<EntityStore> {
             return;
         }
 
-        final PianoInstrumentAsset instrument = (PianoInstrumentAsset) InstrumentAsset.getAssetMap().getAsset("Bell_Cannon_Piano");
+        final PianoInstrumentAsset instrument = (PianoInstrumentAsset) InstrumentAsset.getAssetMap().getAsset("Bell_Cannon_Bell");
         final Note note = songLibrary.getNextNote();
         if (note == null) {
             return;
