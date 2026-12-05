@@ -5,9 +5,10 @@
         {
           "Type": "Simple",
           "Next": {
-            "Type": "Projectile",
+            "Type": "SilverBells.LaunchBell",
             "Config": "Bell_Cannon_Bell",
-            "Lifetime": 10
+            "Lifetime": 10,
+            "Instrument": "Bell_Cannon_Bell"
           },
           "RunTime": 0.13,
           "Effects": {

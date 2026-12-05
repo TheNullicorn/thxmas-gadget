@@ -1,11 +1,49 @@
 {
   "Model": "Bell_Projectile",
   "Interactions": {
-    "ProjectileBounce": {
+    "ProjectileHit": {
       "Interactions": [
         {
-          "Type": "Simple",
-          "Effects": {}
+          "Type": "DamageEntity",
+          "DamageCalculator": {
+            "Type": "Absolute",
+            "BaseDamage": {
+              "Poison": 10
+            },
+            "RandomPercentageModifier": 0.1
+          },
+          "DamageEffects": {
+            "WorldParticles": [
+              {
+                "SystemId": "Impact_Mace_Charged"
+              }
+            ],
+            "Knockback": {
+              "Type": "Radial",
+              "Force": -25,
+              "VelocityConfig": {
+                "AirResistance": 0.97,
+                "AirResistanceMax": 0.96,
+                "GroundResistance": 0.94,
+                "GroundResistanceMax": 0.3,
+                "Threshold": 3.0,
+                "Style": "Exp"
+              },
+              "VelocityType": "Add"
+            }
+          }
+        },
+        {
+          "Type": "RemoveEntity",
+          "Entity": "User"
+        }
+      ]
+    },
+    "ProjectileMiss": {
+      "Interactions": [
+        {
+          "Type": "RemoveEntity",
+          "Entity": "User"
         }
       ]
     }

@@ -18,11 +18,12 @@ import com.hypixel.hytale.server.core.util.io.FileUtil;
 import me.nullicorn.hytale.thxmas.silverbells.asset.instrument.InstrumentAsset;
 import me.nullicorn.hytale.thxmas.silverbells.asset.instrument.PianoInstrumentAsset;
 import me.nullicorn.hytale.thxmas.silverbells.asset.interaction.CycleSongInteraction;
+import me.nullicorn.hytale.thxmas.silverbells.asset.interaction.LaunchBellInteraction;
 import me.nullicorn.hytale.thxmas.silverbells.asset.interaction.UnlockSongInteraction;
 import me.nullicorn.hytale.thxmas.silverbells.asset.song.MidiSongAsset;
 import me.nullicorn.hytale.thxmas.silverbells.asset.song.SongAsset;
 import me.nullicorn.hytale.thxmas.silverbells.bell.BellBounceSystem;
-import me.nullicorn.hytale.thxmas.silverbells.bell.BellSongPlayerComponent;
+import me.nullicorn.hytale.thxmas.silverbells.bell.BellNoteComponent;
 import me.nullicorn.hytale.thxmas.silverbells.song.Note;
 import me.nullicorn.hytale.thxmas.silverbells.song.PitchClass;
 import me.nullicorn.hytale.thxmas.silverbells.song.SongLibraryComponent;
@@ -48,7 +49,7 @@ public class SilverBellsPlugin extends JavaPlugin {
     }
 
 
-    private ComponentType<EntityStore, BellSongPlayerComponent> bellSongPlayerComponentType;
+    private ComponentType<EntityStore, BellNoteComponent> bellNoteComponentType;
     private ComponentType<EntityStore, SongLibraryComponent> songLibraryComponentType;
 
     public SilverBellsPlugin(@Nonnull final JavaPluginInit init) {
@@ -91,12 +92,13 @@ public class SilverBellsPlugin extends JavaPlugin {
 
         this.getCodecRegistry(Interaction.CODEC)
             .register("SilverBells.UnlockSong", UnlockSongInteraction.class, UnlockSongInteraction.CODEC)
-            .register("SilverBells.CycleSong", CycleSongInteraction.class, CycleSongInteraction.CODEC);
+            .register("SilverBells.CycleSong", CycleSongInteraction.class, CycleSongInteraction.CODEC)
+            .register("SilverBells.LaunchBell", LaunchBellInteraction.class, LaunchBellInteraction.CODEC);
 
         // ECS
 
-        this.bellSongPlayerComponentType = this.getEntityStoreRegistry()
-            .registerComponent(BellSongPlayerComponent.class, BellSongPlayerComponent::new);
+        this.bellNoteComponentType = this.getEntityStoreRegistry()
+            .registerComponent(BellNoteComponent.class, BellNoteComponent::new);
 
         this.songLibraryComponentType = this.getEntityStoreRegistry()
             .registerComponent(SongLibraryComponent.class, "SilverBells.SongLibrary", SongLibraryComponent.CODEC);
@@ -214,8 +216,8 @@ public class SilverBellsPlugin extends JavaPlugin {
         }
     }
 
-    public ComponentType<EntityStore, BellSongPlayerComponent> getBellSongPlayerComponentType() {
-        return this.bellSongPlayerComponentType;
+    public ComponentType<EntityStore, BellNoteComponent> getBellNoteComponentType() {
+        return this.bellNoteComponentType;
     }
 
     public ComponentType<EntityStore, SongLibraryComponent> getSongLibraryComponentType() {
