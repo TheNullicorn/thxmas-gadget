@@ -1,5 +1,5 @@
 {
-  "Type": "SilverBells.Bell",
+  "Type": "SilverBells.Piano",
   "SoundEventTemplate": "Bell_Cannon_Bell_Template",
   "SamplePath": "Sounds/Weapons/Bell_Cannon/Instruments/Bell/"
 }
